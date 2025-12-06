@@ -1,0 +1,29 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    width: 100vh;
+    background-color:lightgray;
+}
+
+.box{
+   background-color: red;
+   height: 200px;
+   width: 300px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+ 
+.box:hover{
+   scale: calc(10);
+   transform: translate(12,30);
+   cursor: pointer;
+  
+}
+
+
